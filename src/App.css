@@ -1,0 +1,200 @@
+/* 🌟 General Layout */
+body {
+  background: #0d0d0d; /* dark background */
+  color: #fff;
+}
+
+.App {
+  max-width: 1200px;
+  margin: 20px auto;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #10ecef;
+  margin-bottom: 30px;
+  text-shadow: 0 2px 10px rgba(74, 210, 234, 0.4);
+}
+
+/* 🧱 Board Layout */
+.board {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* 📦 Column Styles */
+.column {
+  background: #1a1a1a;
+  border-radius: 15px;
+  width: 350px;
+  padding: 15px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.7);
+}
+
+.column h2 {
+  background: #10ecef;
+  color: black;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  box-shadow: 0 2px 8px rgba(74, 210, 234, 0.4);
+}
+
+/* ➕ Add Task Form (inside each column) */
+.add-task-form {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.add-task-form input {
+  flex: 1;
+  padding: 8px;
+  background: #111;
+  color: white;
+  border: 2px solid #10ecef;
+  border-radius: 8px;
+  outline: none;
+}
+
+.add-task-form button {
+  background: #10ecef;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: 600;
+}
+
+.add-task-form button:hover {
+  background: #12b854;
+}
+
+/* 🆙 Top Add Form (main input under title) */
+.top-add-form {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.top-add-form input {
+  width: 60%;
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #10ecef;
+  background: #111;
+  color: white;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+  cursor: text;
+}
+
+.top-add-form button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background-color: #10ecef;
+  color: black;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+
+.top-add-form button:hover {
+  background-color: #0ce0d5;
+}
+
+/* 🧩 Task List Area */
+.task-list {
+  min-height: 50px;
+}
+
+/* 🗂️ Task Card Base Style */
+.task-card {
+  background: #141414;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  color: white;
+ 
+}
+
+/* Task Text */
+.task-card p,
+.task-card input {
+  flex: 1;
+  text-align: left;
+  font-size: 15px;
+  margin: 0;
+}
+
+.task-card input {
+  border: 1px solid #10ecef;
+  border-radius: 8px;
+  padding: 5px;
+  background: #0d0d0d;
+  color: #10ecef;
+}
+
+/* Buttons */
+.task-card button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s ease, color 0.2s ease;
+  color: #10ecef;
+}
+
+.task-card button:hover {
+  transform: scale(1.2);
+  color: #14ede2;
+}
+
+/* 🎨 Column-Based Colors */
+.task-card.todo {
+  border-left: 5px solid #16da64;
+}
+
+.task-card.inProgress {
+
+  border-left: 5px solid #cbd416;
+}
+
+.task-card.done {
+
+  border-left: 5px solid #1466f3;
+}
+
+.task-card.done p {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.task-card.done button.edit-btn {
+  display: none;
+}
+
+.choose-column{
+   padding: 10px;
+  font-size: 16px;
+  border: 2px solid #10ecef;
+  background: #111;
+  color: #ffffff;
+  /* border-radius: 5px; */
+  outline: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}

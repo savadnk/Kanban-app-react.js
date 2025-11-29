@@ -1,0 +1,23 @@
+:root {
+  --bg: #f3f4f6;
+  --panel: #ffffff;
+  --accent: #0ea5a4;
+  --muted: #6b7280;
+  --danger: #ef4444
+}
+
+
+body {
+  margin: 0;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  /* background: linear-gradient(100deg, #16da64, rgb(33, 33, 33)); */
+  color: #222;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box
+}
